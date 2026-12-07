@@ -493,3 +493,7 @@ footer {
   transform: rotate(45deg);
   margin-bottom: 3px;
 }
+
+.hide {
+    display: none;
+}
