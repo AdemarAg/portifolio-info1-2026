@@ -484,12 +484,12 @@ footer {
     border-color: #008000;
 }
 
-.check-container:checked::after {
+.check-container input[type="checkbox"]:checked::after {
   content: "";
-  width: 5px;
-  height: 10px;
-  border: solid white; /* Cor do sinal de V */
-  border-width: 0 3px 3px 0; /* Cria apenas as bordas direita e inferior (formando um L) */
-  transform: rotate(45deg); /* Gira o "L" em 45 graus para virar um "V" */
-  margin-bottom: 2px; /* Pequeno ajuste para centralizar */
+  width: 7px;
+  height: 14px;
+  border: solid white;
+  border-width: 0 3px 3px 0;
+  transform: rotate(45deg);
+  margin-bottom: 3px;
 }
